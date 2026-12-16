@@ -1,0 +1,11 @@
+db_path: data/film.db
+history_start: "1990-01-01"
+model_start: "2000-01-01"
+model_end: "2019-12-31"
+train_end_year: 2015
+budget_floor_real: 1000000
+cpi_base_year: 2019
+breakeven_multiple: 2.5
+talent_lag_days: 90
+shrinkage_k: 3
+seed: 42
